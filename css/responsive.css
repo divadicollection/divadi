@@ -1,0 +1,242 @@
+
+/* =========================================
+   TABLETTES : à partir de 768px
+========================================= */
+@media (min-width: 768px) {
+
+    /* NAVBAR */
+    .nav {
+        padding: 0.8rem 3rem;
+    }
+
+    .nav-menu-container{
+        display: none;
+    }
+
+    .nav-links-container {
+        position: static;
+        transform: none;
+        width: auto;
+        height: auto;
+        background: transparent;
+    }
+
+    .nav-links-container ul {
+        flex-direction: row;
+        align-items: center;
+        justify-content: center;
+        gap: 1.5rem;
+        padding: 0;
+    }
+
+    .nav-links-container ul li {
+        border: none;
+        padding: 0;
+    }
+
+    .nav-links-container ul li a {
+        font-size: 0.9rem;
+    }
+
+    .close-menu-icon,
+    .menu-overlay, .panier-container {
+        display: none !important;
+    }
+
+    /* WELCOME */
+    .main {
+        min-height: 80vh;
+    }
+
+    .welcome-img-mobile {
+        display: none;
+    }
+    .welcome-img-computer {
+        display: block;
+    }
+    .welcome img {
+        width: 100%;
+        max-height: 650px;
+        object-fit: cover;
+    }
+
+    .welcome p {
+        font-size: 1.5rem;
+    }
+
+    /* BOUTIQUE */
+    .store {
+        max-width: 1100px;
+        margin: 5rem auto 0;
+        padding: 3rem 2rem;
+    }
+
+    .store > p:first-of-type {
+        max-width: 750px;
+    }
+
+    .card-product {
+        max-width: 400px;
+        margin: 0 auto 2rem;
+    }
+
+    .card-product img {
+        max-height: 550px;
+        object-fit: cover;
+    }
+
+    /* PANIER */
+    .cart-section,
+    .order-section {
+        max-width: 750px;
+        margin-left: auto !important;
+        margin-right: auto !important;
+    }
+
+    .cart-items-container {
+        padding: 1.5rem;
+    }
+
+    .cart-item {
+        gap: 20px;
+    }
+
+    .cart-product-info {
+        gap: 20px !important;
+    }
+
+    .cart-color-square {
+        width: 65px;
+        height: 65px;
+        min-width: 65px;
+    }
+
+    /* FORMULAIRE */
+    .order-section {
+        padding: 2.5rem;
+    }
+
+    #order-form {
+        gap: 12px;
+    }
+
+    #order-form label {
+        font-size: 15px;
+    }
+
+    #order-form input,
+    #order-form select,
+    #order-form textarea {
+        font-size: 15px;
+    }
+
+
+
+    /* CAROUSEL */
+    .carousel-btn {
+        width: 42px;
+        height: 42px;
+    }
+
+    .carousel-images img {
+        max-height: 800px;
+    }
+}
+
+
+/* =========================================
+   GRAND ÉCRAN : à partir de 1024px
+========================================= */
+@media (min-width: 1024px) {
+
+    /* NAVBAR */
+    .nav {
+        padding: 0.8rem 7%;
+    }
+
+    .nav-links-container ul {
+        gap: 2rem;
+    }
+
+    .nav-links-container ul li a {
+        font-size: 1rem;
+    }
+
+    .nav-logo-container h1 {
+        font-size: 3.5rem;
+    }
+
+    /* WELCOME */
+    .main {
+        min-height: 85vh;
+    }
+
+    .welcome img {
+        max-height: 750px;
+    }
+
+    .welcome p {
+        font-size: 1.7rem;
+    }
+
+    .welcome a {
+        font-size: 1.1rem;
+        padding: 0.8rem 2rem;
+    }
+
+    /* BOUTIQUE */
+    .store {
+        max-width: 1200px;
+        padding: 4rem 3rem;
+    }
+
+    .store h2 {
+        font-size: 4rem;
+    }
+
+    .card-product {
+        max-width: 400px;
+        padding: 2rem;
+    }
+
+    .card-product h4 {
+        font-size: 1.6rem;
+    }
+
+    .store .card-product p {
+        font-size: 1.2rem;
+    }
+
+    .color-option {
+        width: 35px;
+        height: 35px;
+    }
+
+    /* PANIER ET FORMULAIRE */
+    .cart-section,
+    .order-section {
+        max-width: 800px;
+    }
+
+    .order-section {
+        padding: 3rem;
+    }
+
+    .order-section h2 {
+        font-size: 2rem;
+    }
+
+    /* POPUP */
+    .popup-content {
+        max-width: 430px;
+        padding: 40px 35px;
+    }
+
+    .popup-content h2 {
+        font-size: 26px;
+    }
+
+    .popup-content p {
+        font-size: 15px;
+    }
+}

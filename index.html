@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <title>DIVADI - Algérie</title>
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="css/styles.css">
+    <link rel="stylesheet" type="text/css" href="css/responsive.css">
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.3.1/css/all.css"/>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Smooch+Sans:wght@100..900&display=swap" rel="stylesheet">
+</head>
+
+
+<!-- Popup de confirmation -->
+<div class="success-popup" id="success-popup">
+  <div class="popup-content">
+    <div class="success-icon">✓</div>
+    <h2>Commande envoyée !</h2>
+    <p>Merci pour votre confiance.</p>
+    <p>Votre commande a bien été enregistrée. Nous vous contacterons prochainement.</p>
+    <p>تم توثيق طلبيتكم بنجاح، سنتواصل معكم قريبا.</p>
+    <button type="button" id="close-popup">Continuer</button>
+  </div>
+</div>
+
+<body>
+<header>
+  <div class="mini-nav flex-center">
+    <p>Paiement à la livraison</p>
+  </div>
+  <nav class="nav flex-between">
+        <div class="panier-container">
+          <i class="fa-solid fa-cart-shopping" id="to-manteaux2"></i>
+        </div>
+        <div class="nav-logo-container">
+            <a href="#"><h1>DIVADI</h1></a>
+        </div>
+
+        <!-- menu overlay show when menu open in mobile and tablet devices -->
+        <div class="menu-overlay" id="menu-overlay"></div>
+        <!-- the menu -->
+        <div class="nav-links-container">
+            <i class="fa-solid fa-xmark fa-large close-menu-icon" id="menu-close"></i>
+            <ul>
+                <li><a href="#">ACCUEIL</a></li>
+                <li><a id="to-manteaux">MANTEAUX</a></li>
+                <li><a href="https://wa.me/213556032854" target="_blank"
+   rel="noopener"><i class="fa-brands fa-whatsapp"></i>    Whatsapp</a></li>
+                <li><a href="tel:+213556032854"><i class="fa-solid fa-phone"></i>    APPELER</a></li>
+            </ul>
+        </div>
+
+        <div class="nav-menu-container">
+            <i class="fa-solid fa-bars-staggered fa-lg open-menu-icon" id="menu-toggle"></i>
+        </div>
+  </nav>
+</header>
+
+<main class="main">
+  <section class="welcome">
+    <img src="assets/img/welcome-mobile.jpg" class="welcome-img-mobile"/>
+    <img src="assets/img/computer-bg.jpg" class="welcome-img-computer"/>
+    <p>Le style passe, l'élégance démeure</p>
+    <a id="buy-now">Acheter maintenant</a>
+  </section>
+
+  <section class="store" id="store">
+    <h2>NOTRE BOUTIQUE</h2>
+    <p>Des pièces élégantes, aux finitions soignées et à la qualité choisie avec attention. De nouveaux modèles arrivent bientôt !</p>
+    <!-- ====================== PRODUIT  ====================== -->
+    <div class="card-product">
+      <!--<img src="assets/img/modele1.jpg"/>-->
+      <div class="product-carousel">
+
+    <button class="carousel-btn prev" type="button" aria-label="Image précédente">
+        &#10094;
+    </button>
+
+    <div class="carousel-images" id="carousel-images">
+        <img src="assets/img/victoria5.jpg" alt="Manteau Victoria - vue de face">
+        <img src="assets/img/victoria3.jpg" alt="Manteau Victoria - vue de dos">
+        <img src="assets/img/victoria2.jpg" alt="Manteau Victoria - détail du tissu">
+        <img src="assets/img/victoria1.jpg" alt="Manteau Victoria - porté">
+    </div>
+
+    <button class="carousel-btn next" type="button" aria-label="Image suivante">
+        &#10095;
+    </button>
+
+    <div class="carousel-dots" id="carousel-dots"></div>
+
+</div>
+
+      <div class="card-description">
+        <h4>Manteau Victoria</h4>
+        <p>5500 DA</p>
+
+        <div class="color-selection">
+          <label>Couleur : <span id="selected-color">Noir</span></label>
+
+          <div class="color-options">
+            <button type="button" class="color-option active" data-color="Noir" style="--color: #171717"></button>
+            <button type="button" class="color-option" data-color="Beige" style="--color: #EDE8D0"></button>
+            <button type="button" class="color-option" data-color="Camel" style="--color: #C19A6B"></button>
+            <button type="button" class="color-option" data-color="Moka" style="--color: #7B5B46"></button>
+            <button type="button" class="color-option" data-color="Gris" style="--color: #808080"></button>
+          </div>
+        </div>
+
+        <div class="product-size">
+          <label for="size">Taille</label>
+          <select id="size">
+            <option>Taille1 36 jusqu'à 40</option>
+            <option>Taille2 42 jusqu'à 46</option>
+          </select>
+        </div>
+      </div>
+      <button class="card-button" id="add-to-cart">Ajouter au panier</button>
+    </div>
+
+
+    <!-- ====================== PANIER  ====================== -->
+    <section class="cart-section" id="cart-section">
+      <h4>Mon panier <span id="cart-count">(0)</span></h4>
+      <!-- <h2>Mon panier <span id="cart-count">(0)</span></h2> -->
+      <div class="cart-items-container">
+      <div id="cart-items">
+        Votre panier est vide.
+      </div>
+
+      <div class="total">
+        <strong>Total :</strong>
+        <strong id="cart-total">0 DA</strong>
+      </div>
+      </div>
+    </section>
+
+
+
+    <!-- ====================== PANIER  ====================== -->
+    <section class="order-section">
+      <h2>Informations de livraison</h2>
+
+      <form id="order-form">
+
+        <label for="customer-name">Nom *</label>
+        <input id="customer-name" type="text" required>
+
+        <label for="customer-firstname">Prénom *</label>
+        <input id="customer-firstname" type="text" required>
+
+        <label for="customer-phone">Téléphone *</label>
+        <input id="customer-phone" type="tel"  inputmode="numeric"
+  pattern="[0-9]{10}"
+  minlength="10"
+  placeholder="Ex : 0550123456" required>
+
+        <label for="customer-wilaya">Wilaya *</label>
+        <select name="Choisir une wilaya" id="customer-wilaya" required>
+          <option value="" disabled selected>Choisir une wilaya</option>
+          <option value="Adrar">1- Adrar</option>
+<option value="Chlef">2- Chlef</option>
+<option value="Laghouat">3- Laghouat</option>
+<option value="Oum El Bouaghi">4- Oum El Bouaghi</option>
+<option value="Batna">5- Batna</option>
+<option value="Béjaïa">6- Béjaïa</option>
+<option value="Biskra">7- Biskra</option>
+<option value="Béchar">8- Béchar</option>
+<option value="Blida">9- Blida</option>
+<option value="Bouira">10- Bouira</option>
+<option value="Tamanrasset">11- Tamanrasset</option>
+<option value="Tébessa">12- Tébessa</option>
+<option value="Tlemcen">13- Tlemcen</option>
+<option value="Tiaret">14- Tiaret</option>
+<option value="Tizi Ouzou">15- Tizi Ouzou</option>
+<option value="Alger">16- Alger</option>
+<option value="Djelfa">17- Djelfa</option>
+<option value="Jijel">18- Jijel</option>
+<option value="Sétif">19- Sétif</option>
+<option value="Saïda">20- Saïda</option>
+<option value="Skikda">21- Skikda</option>
+<option value="Sidi Bel Abbès">22- Sidi Bel Abbès</option>
+<option value="Annaba">23- Annaba</option>
+<option value="Guelma">24- Guelma</option>
+<option value="Constantine">25- Constantine</option>
+<option value="Médéa">26- Médéa</option>
+<option value="Mostaganem">27- Mostaganem</option>
+<option value="M'Sila">28- M'Sila</option>
+<option value="Mascara">29- Mascara</option>
+<option value="Ouargla">30- Ouargla</option>
+<option value="Oran">31- Oran</option>
+<option value="El Bayadh">32- El Bayadh</option>
+<option value="Illizi">33- Illizi</option>
+<option value="Bordj Bou Arréridj">34- Bordj Bou Arréridj</option>
+<option value="Boumerdès">35- Boumerdès</option>
+<option value="El Tarf">36- El Tarf</option>
+<option value="Tindouf">37- Tindouf</option>
+<option value="Tissemsilt">38- Tissemsilt</option>
+<option value="El Oued">39- El Oued</option>
+<option value="Khenchela">40- Khenchela</option>
+<option value="Souk Ahras">41- Souk Ahras</option>
+<option value="Tipaza">42- Tipaza</option>
+<option value="Mila">43- Mila</option>
+<option value="Aïn Defla">44- Aïn Defla</option>
+<option value="Naâma">45- Naâma</option>
+<option value="Aïn Témouchent">46- Aïn Témouchent</option>
+<option value="Ghardaïa">47- Ghardaïa</option>
+<option value="Relizane">48- Relizane</option>
+<option value="Timimoun">49- Timimoun</option>
+<option value="Ouled Djellal">51- Ouled Djellal</option>
+<option value="Béni Abbès">52- Béni Abbès</option>
+<option value="In Salah">53- In Salah</option>
+<option value="In Guezzam">54- In Guezzam</option>
+<option value="Touggourt">55- Touggourt</option>
+<option value="El M'Ghair">57- El M'Ghair</option>
+<option value="El Meniaa">58- El Meniaa</option>
+        </select>
+
+        <label for="delivery-method">Mode de livraison *</label>
+        <select id="delivery-method" required>
+          <option value="" disabled selected>Choisir un mode de livraison</option>
+          <option value="home">Livraison à domicile</option>
+          <option value="office">Livraison au bureau</option>
+        </select>
+
+        <p>Frais de livraison : <span id="delivery-price">0 DA</span></p>
+        
+        <label for="customer-commune">Commune *</label>
+        <input id="customer-commune" type="text" required>
+
+        <label for="customer-address">Adresse</label>
+        <textarea id="customer-address"></textarea>
+
+        <label for="customer-note">Remarque (facultatif)</label>
+        <textarea id="customer-note"></textarea>
+
+        <button type="submit" id="submit-order">
+          Confirmer ma commande
+        </button>
+
+        <p id="order-message"></p>
+
+      </form>
+
+
+  </section>
+
+</main>
+
+<footer>
+
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+<script src="js/delivery.js"></script>
+<script src="js/scripts.js"></script>
+</body>
+</html>

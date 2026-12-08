@@ -30,7 +30,7 @@ emailjs.init({
 const SERVICE_ID = "service_fmctebi";
 const TEMPLATE_ID = "template_ik1tlwm";
 
-const PRICE = 5500;
+const PRICE = 4000;
 const STORAGE_KEY = "cashmere-cart";
 
 let cart = JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]");

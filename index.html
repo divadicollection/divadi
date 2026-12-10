@@ -61,16 +61,7 @@
 </header>
 
 <main class="main">
-  <section class="welcome">
-    <img src="assets/img/welcome-mobile.jpg" class="welcome-img-mobile"/>
-    <img src="assets/img/computer-bg.jpg" class="welcome-img-computer"/>
-    <p>Le style passe, l'élégance démeure</p>
-    <a id="buy-now">Acheter maintenant</a>
-  </section>
-
   <section class="store" id="store">
-    <h2>NOTRE BOUTIQUE</h2>
-    <p>Des pièces élégantes, aux finitions soignées et à la qualité choisie avec attention. De nouveaux modèles arrivent bientôt !</p>
     <!-- ====================== PRODUIT  ====================== -->
     <div class="card-product">
       <!--<img src="assets/img/modele1.jpg"/>-->
@@ -81,11 +72,11 @@
     </button>
 
     <div class="carousel-images" id="carousel-images">
-        <img src="assets/img/victoria6.jpg" alt="Manteau Victoria - vue de face">
-        <img src="assets/img/victoria5.jpg" alt="Manteau Victoria - vue de face">
-        <img src="assets/img/victoria3.jpg" alt="Manteau Victoria - vue de dos">
-        <img src="assets/img/victoria2.jpg" alt="Manteau Victoria - détail du tissu">
-        <img src="assets/img/victoria1.jpg" alt="Manteau Victoria - porté">
+        <img src="assets/img/pic4.jpg" alt="Manteau Victoria - vue de face">
+        <img src="assets/img/pic1.jpg" alt="Manteau Victoria - vue de face">
+        <img src="assets/img/pic7.jpg" alt="Manteau Victoria - vue de dos">
+        <img src="assets/img/pic8.jpg" alt="Manteau Victoria - détail du tissu">
+        <img src="assets/img/pic2.jpg" alt="Manteau Victoria - porté">
     </div>
 
     <button class="carousel-btn next" type="button" aria-label="Image suivante">
@@ -120,23 +111,22 @@
           </select>
         </div>
       </div>
-      <button class="card-button" id="add-to-cart">Ajouter au panier</button>
+      <button class="card-button" id="add-to-cart">أضف إلى مشترياتي</button>
     </div>
 
 
     <!-- ====================== PANIER  ====================== -->
     <section class="cart-section" id="cart-section">
-      <h4>Mon panier <span id="cart-count">(0)</span></h4>
-      <p style="color: rgb(17, 48, 187);">الدفع عند الاستلام</p>
+      <h4>مشترياتي <span id="cart-count">(0)</span></h4>
       <!-- <h2>Mon panier <span id="cart-count">(0)</span></h2> -->
       <div class="cart-items-container">
       <div id="cart-items">
         Votre panier est vide.
       </div>
 
-      <div class="total">
-        <strong>Total :</strong>
+      <div class="total flex-between">
         <strong id="cart-total">0 DA</strong>
+        <strong>السعر الإجمالي</strong>
       </div>
       </div>
     </section>
@@ -145,25 +135,23 @@
 
     <!-- ====================== PANIER  ====================== -->
     <section class="order-section">
-      <h2>Informations de livraison</h2>
+      <h2>استمارة الطلب</h2>
+      <p>المرجو إدخال المعلومات الخاصة بك</p>
 
       <form id="order-form">
 
-        <label for="customer-name">Nom *</label>
+        <label for="customer-name">* الإسم الكامل</label>
         <input id="customer-name" type="text" required>
 
-        <label for="customer-firstname">Prénom *</label>
-        <input id="customer-firstname" type="text" required>
-
-        <label for="customer-phone">Téléphone *</label>
+        <label for="customer-phone">* الهاتف</label>
         <input id="customer-phone" type="tel"  inputmode="numeric"
   pattern="[0-9]{10}"
   minlength="10"
   placeholder="Ex : 0550123456" required>
 
-        <label for="customer-wilaya">Wilaya *</label>
+        <label for="customer-wilaya">* الولاية</label>
         <select name="Choisir une wilaya" id="customer-wilaya" required>
-          <option value="" disabled selected>Choisir une wilaya</option>
+          <option value="" disabled selected>اختاري الولاية</option>
           <option value="Adrar">1- Adrar</option>
 <option value="Chlef">2- Chlef</option>
 <option value="Laghouat">3- Laghouat</option>
@@ -222,26 +210,26 @@
 <option value="El Meniaa">58- El Meniaa</option>
         </select>
 
-        <label for="delivery-method">Mode de livraison *</label>
+        <label for="delivery-method">* طريقة التوصيل</label>
         <select id="delivery-method" required>
-          <option value="" disabled selected>Choisir un mode de livraison</option>
-          <option value="home">Livraison à domicile</option>
-          <option value="office">Livraison au bureau</option>
+          <option value="" disabled selected>اختاري طريقة التوصيل</option>
+          <option value="home">التوصيل إلى باب المنزل</option>
+          <option value="office">التوصيل إلى المكتب</option>
         </select>
 
-        <p>Frais de livraison : <span id="delivery-price">0 DA</span></p>
+        <p>سعر التوصيل :<br>
+        <span id="delivery-price">دج 0</span>
+        </p>
         
-        <label for="customer-commune">Commune *</label>
+        <label for="customer-commune">* البلدية</label>
         <input id="customer-commune" type="text" required>
 
-        <label for="customer-address">Adresse</label>
+        <label for="customer-address">العنوان</label>
         <textarea id="customer-address"></textarea>
 
-        <label for="customer-note">Remarque (facultatif)</label>
-        <textarea id="customer-note"></textarea>
 
         <button type="submit" id="submit-order">
-          Confirmer ma commande
+          إشتري الآن
         </button>
 
         <p id="order-message"></p>

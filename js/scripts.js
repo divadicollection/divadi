@@ -58,7 +58,7 @@ function updateAddressRequirement() {
   addressInput.required = isHomeDelivery;
 
   addressInput.previousElementSibling.textContent =
-    isHomeDelivery ? "Adresse *" : "Adresse (facultatif)";
+    isHomeDelivery ? "* العنوان" : "العنوان (اختياري)";
 }
 
 deliverySelect.addEventListener("change", updateAddressRequirement);
@@ -285,12 +285,10 @@ document.getElementById("order-form").addEventListener("submit", async (event) =
 
   const params = {
     customer_name: document.getElementById("customer-name").value.trim(),
-    customer_firstname: document.getElementById("customer-firstname").value.trim(),
     customer_phone: document.getElementById("customer-phone").value.trim(),
     customer_wilaya: document.getElementById("customer-wilaya").value.trim(),
     customer_commune: document.getElementById("customer-commune").value.trim(),
     customer_address: document.getElementById("customer-address").value.trim(),
-    customer_note: document.getElementById("customer-note").value.trim() || "Aucune",
     order_details: orderDetails,
     // order_total: formatPrice(total)
     order_total: total + calculateDelivery() + " DA"
@@ -344,13 +342,7 @@ addToCartButton.addEventListener("click", () => {
   });
 });
 
-const buyNowButton = document.getElementById("buy-now");
 
-buyNowButton.addEventListener("click", () => {
-  document.getElementById("store").scrollIntoView({
-    behavior: "smooth"
-  });
-});
 
 
 const goToManteaux = document.getElementById("to-manteaux");

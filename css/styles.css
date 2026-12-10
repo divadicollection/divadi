@@ -189,7 +189,6 @@ button{
 }
 .store h2{
     font-size: 3rem;
-    letter-spacing: 5px;
 }
 .store > p:first-of-type{
     text-align: justify;

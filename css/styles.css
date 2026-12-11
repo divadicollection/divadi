@@ -190,6 +190,41 @@ button{
 .store h2{
     font-size: 3rem;
 }
+.product-description {
+  direction: rtl;
+  text-align: right;
+  background-color: #f8f0ed; /* Beige très doux assorti à votre fond */
+  border-right: 3px solid #8b1e24; /* Trait élégant à droite (couleur de votre bouton) */
+  border-radius: 6px;
+  padding: 12px 15px;
+  margin: 12px 0;
+  color: #3a322d;
+  font-size: 13.5px;
+  line-height: 0.8;
+}
+
+.product-description h4 {
+  margin: 0 0 2px 0;
+  font-size: 14.5px;
+  font-weight: 700;
+  color: #1f1a17;
+}
+
+.product-description ul {
+  margin: 0;
+  padding-right: 18px; /* Espace propre pour les puces à droite */
+  list-style-type: disc; /* Points ronds nets (ou mettez "- " pour des tirets) */
+}
+
+.product-description li {
+  margin-bottom: 1px;
+}
+
+.product-description li:last-child {
+  margin-bottom: 0;
+}
+
+
 .store > p:first-of-type{
     text-align: justify;
     color:#474646;
